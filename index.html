@@ -6,8 +6,8 @@
 
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NW Kali — Private Martial Arts Instruction · Oregon & Washington</title>
-  <meta name="description" content="Private martial arts instruction in Oregon & Washington. Kali, JKD, Silat, and Muay Thai — one instructor, one client, no shared classes." />
+  <title>NW Kali — Kali, JKD, Silat & Muay Thai Training · Online, Group & Private</title>
+  <meta name="description" content="Train Filipino Martial Arts, JKD, Silat, and Muay Thai with Sifu Christopher Clarke. Join the waitlist for online training or a group in your area, or apply for private instruction." />
 
   <!-- Canonical -->
   <link rel="canonical" href="https://nwkali.com/" />
@@ -15,8 +15,8 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nwkali.com/" />
-  <meta property="og:title" content="NW Kali — Private Martial Arts Instruction · Oregon & Washington" />
-  <meta property="og:description" content="Private martial arts instruction in Oregon & Washington. Kali, JKD, Silat, and Muay Thai — one instructor, one client, no shared classes." />
+  <meta property="og:title" content="NW Kali — Kali, JKD, Silat & Muay Thai Training · Online, Group & Private" />
+  <meta property="og:description" content="Train Filipino Martial Arts, JKD, Silat, and Muay Thai with Sifu Christopher Clarke. Join the waitlist for online training or a group in your area, or apply for private instruction." />
   <meta property="og:image" content="https://nwkali.com/images/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -24,8 +24,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="NW Kali — Private Martial Arts Instruction · Oregon & Washington" />
-  <meta name="twitter:description" content="Private martial arts instruction in Oregon & Washington. Kali, JKD, Silat, and Muay Thai — one instructor, one client, no shared classes." />
+  <meta name="twitter:title" content="NW Kali — Kali, JKD, Silat & Muay Thai Training · Online, Group & Private" />
+  <meta name="twitter:description" content="Train Filipino Martial Arts, JKD, Silat, and Muay Thai with Sifu Christopher Clarke. Join the waitlist for online training or a group in your area, or apply for private instruction." />
   <meta name="twitter:image" content="https://nwkali.com/images/og-image.jpg" />
 
   <!-- Schema: LocalBusiness -->
@@ -39,7 +39,7 @@
         "url": "https://nwkali.com/",
         "telephone": "+18445535254",
         "email": "contact@nwkali.com",
-        "description": "Private martial arts instruction in Oregon and Washington. Filipino Martial Arts, Jeet Kune Do, Silat, and Muay Thai — one instructor, one client, no shared classes.",
+        "description": "Martial arts instruction in Filipino Martial Arts, Jeet Kune Do, Silat, and Muay Thai. Online and group training by waitlist, private instruction by application.",
         "areaServed": [
           {"@type": "State", "name": "Oregon"},
           {"@type": "State", "name": "Washington"}
@@ -463,24 +463,29 @@
       .nav-links { display: none; }
     }
   </style>
+  <link rel="stylesheet" href="/assets/site.css" />
 </head>
 <body>
 
   <!-- ─── NAV ────────────────────────────────────────────── -->
   <header>
-    <nav>
+    <nav aria-label="Main">
       <div class="nav-inner">
         <img src="/images/american_flag menu.jpeg" alt="American Flag" style="height:24px;" />
-        <a href="/"><img src="/images/NW Kali Logo.jpeg" alt="NW Kali — Private Filipino Martial Arts Instruction Oregon &amp; Washington" style="height:52px;" /></a>
-        <ul class="nav-links">
-          <li><a href="/" class="active">Home</a></li>
-          <li><a href="/legacy/">Legacy</a></li>
+        <a href="/"><img src="/images/NW Kali Logo.jpeg" alt="NW Kali home" style="height:52px;" /></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <ul class="nav-links" id="site-menu">
+          <li><a href="/online/">Online</a></li>
+          <li><a href="/group-training/">Group</a></li>
           <li><a href="/praxis/">Praxis</a></li>
-          <li><a href="/about/">About</a></li>
+          <li><a href="/legacy/">Legacy</a></li>
+          <li><a href="/private-training/">Private</a></li>
           <li><a href="/insights/">Insights</a></li>
           <li><a href="/gear/">Gear</a></li>
-          <li><a href="/private-training/">Training</a></li>
-        </ul>        <a href="tel:8445535254" class="nav-phone">844-JKD-KALI</a>
+          <li><a href="/about/">About</a></li>
+          <li class="only-small"><a href="tel:8445535254">Call 844-JKD-KALI</a></li>
+        </ul>
+        <a href="tel:8445535254" class="nav-phone">844-JKD-KALI</a>
       </div>
     </nav>
   </header>
@@ -489,11 +494,12 @@
   <section id="hero">
     <div class="two-col">
       <div class="hero-text">
-        <h1>NW KALI</h1>
+        <h1 style="font-size:clamp(38px,4.6vw,60px);letter-spacing:-2px;">Train Kali and JKD online, in a group, or privately.</h1>
         <p class="hero-sub">
           Self Defense, Integrated EDC Skills and Legacy FMA / JKD<br>
           in OR &amp; WA since 1987
         </p>
+        <p style="margin-bottom:2.25rem;"><a href="#train" class="btn btn--primary">Find your way to train</a></p>
         <ul class="discipline-list">
           <li class="discipline-item">
             <span class="discipline-bullet"></span>
@@ -512,7 +518,7 @@
           <li class="discipline-item">
             <span class="discipline-bullet"></span>
             <span>
-              <span class="discipline-name">Maphilndo Martial Arts</span>
+              <span class="discipline-name">Maphilindo Martial Arts</span>
               <span class="discipline-sub"> · Silat · Kuntao</span>
             </span>
           </li>
@@ -531,23 +537,49 @@
     </div>
   </section>
 
+  <section id="train" class="section--linen">
+    <div class="ways">
+      <div class="ways-head">
+        <h2>Three ways to train.</h2>
+        <p>Learn online, train in person, or apply for private instruction.</p>
+      </div>
+      <div class="ways-main">
+        <div class="way">
+          <div class="way-tag">Start your training</div>
+          <h3>Train online</h3>
+          <p>Praxis lessons packaged one practical subject at a time, and Legacy presentations that build in order.</p>
+          <a href="/online/" class="btn btn--primary">Learn how</a>
+        </div>
+        <div class="way">
+          <div class="way-tag">In-person training</div>
+          <h3>Semi-private or group instruction</h3>
+          <p>Tell us where you are and what you want to learn.</p>
+          <a href="/group-training/#join" class="btn btn--primary">Find training partners in your area</a>
+        </div>
+      </div>
+      <div class="way-private">
+        <p><strong>Private training</strong> is available by application.</p>
+        <a href="/private-training/">About private training</a>
+      </div>
+    </div>
+  </section>
+
   <!-- ─── SEC 2 — CAPABILITY ─────────────────────────────── -->
   <section id="capability" class="section--navy">
     <div class="two-col">
       <div>
-        <span class="eyebrow eyebrow--dark">Private Martial Arts Instruction · Oregon &amp; Washington</span>
+        <span class="eyebrow eyebrow--dark">Praxis and Legacy</span>
         <h2>Capability That Cannot Be Taken Away.</h2>
         <p>
-          Private, personalized training in Filipino Martial Arts, JKD, Silat, and Muay Thai. One instructor. One client. No shared classes, no rotating schedules, no compromise. Whether you want real-world self-defense capability (Praxis) or the complete martial arts curriculum from foundations to instructor rank (Legacy) — training is built around you.
+          Training in Filipino Martial Arts, JKD, Silat, and Muay Thai. Choose real-world self-defense capability (Praxis) or the complete martial arts curriculum from foundations to instructor rank (Legacy).
         </p>
         <div class="btn-group">
-          <a href="/private-training/" class="btn btn--primary">Apply for Private Training</a>
-          <a href="/legacy/" class="btn btn--ghost">Explore the Curriculum</a>
+          <a href="/praxis/" class="btn btn--primary">Explore Praxis</a>
+          <a href="/legacy/" class="btn btn--ghost">Explore Legacy</a>
         </div>
-        <p class="cap-note">Currently accepting a limited number of new private clients.</p>
       </div>
       <div>
-        <img src="/images/Home sec 2 Hero_jab.png" alt="Sifu Christopher Clarke demonstrating Panantukan Filipino boxing with training partner" />
+        <img src="/images/home-hero-jab.jpg" alt="Sifu Christopher Clarke demonstrating Panantukan Filipino boxing with training partner" />
       </div>
     </div>
   </section>
@@ -557,7 +589,7 @@
     <div class="section-header container">
       <span class="eyebrow eyebrow--light">Two Paths. One Standard.</span>
       <h2>Choose Your Training Focus.</h2>
-      <p class="choose-sub">Both tracks are taught privately, one-on-one, by the same instructor, with the same standard of quality. The difference is your objective.</p>
+      <p class="choose-sub">Both tracks come from the same instructor, with the same standard of quality. The difference is your objective.</p>
     </div>
     <div class="track-grid">
       <div class="track-card">
@@ -574,7 +606,7 @@
       </div>
       <div class="track-card">
         <div class="track-label">Legacy · The Full Curriculum</div>
-        <h3>The Complete Art. Trained Correctly.</h3>
+        <h3>The Complete Art. Step by Step.</h3>
         <p class="track-tagline">The authentic phase curriculum of the Inosanto lineage — all of it, not a condensed version. Filipino Martial Arts, JKD, Maphilindo Silat, and Muay Thai, taught progressively and safely.</p>
         <ul class="track-features">
           <li class="track-feature"><span class="track-feature-bullet"></span>Depth and cultivation — the full system</li>
@@ -591,11 +623,11 @@
   <section id="instructor" class="section--navy">
     <div class="two-col two-col--reverse">
       <div>
-        <img src="/images/Gloves Sec 3.png" alt="Sifu Christopher Clarke training sticky hands with Master Dan Inosanto — NW Kali" />
+        <img src="/images/home-instructor.jpg" alt="Sifu Christopher Clarke training sticky hands with Master Dan Inosanto — NW Kali" />
       </div>
       <div>
         <span class="eyebrow eyebrow--dark">Your Instructor</span>
-        <h2>Lineage Matters. So Does 37 Years of Application.</h2>
+        <h2>Lineage Matters. So Do 40+ Years of Experience.</h2>
         <p>
           An instructor in the Inosanto method of FMA / JKD since 1987, Sifu/Guro Clarke opened the first Kali / JKD school in Portland, OR under the Inosanto lineage — and the first commercial Muay Thai school in Portland. In 1998 Sifu Clarke was awarded the rank of Full Instructor under Master Inosanto. For decades he has assisted in teaching all levels of law enforcement throughout Oregon, Washington, and California.
         </p>
@@ -625,39 +657,13 @@
     </div>
   </section>
 
-  <!-- ─── SEC 6 — FORMAT ─────────────────────────────────── -->
-  <section id="format">
-    <div class="format-grid">
-      <div class="format-panel format-panel--navy">
-        <span class="eyebrow eyebrow--dark">The Format</span>
-        <h2>One Instructor. One Client. No Compromise.</h2>
-        <p style="color:rgba(255,255,255,0.65);font-size:14px;margin-bottom:1.75rem;">Every session is built around your specific goals, your current level, and your schedule. No shared classes. No rotating instructors. No filler sessions.</p>
-        <ul class="format-list">
-          <li class="format-item">One-on-one, fully personalized instruction</li>
-          <li class="format-item">Training adapted to your pace and goals</li>
-          <li class="format-item">Fully private — no class schedules, no waiting</li>
-          <li class="format-item">Praxis or Legacy track — or a blend of both</li>
-          <li class="format-item">Discreet, professional environment</li>
-        </ul>
-      </div>
-      <div class="format-panel format-panel--linen">
-        <span class="eyebrow eyebrow--light">How It Works</span>
-        <h2>How It Works</h2>
-        <div class="step-list">
-          <div class="step">
-            <span class="step-num">01</span>
-            <p class="step-text"><strong>Submit an inquiry.</strong> No commitment — just a conversation.</p>
-          </div>
-          <div class="step">
-            <span class="step-num">02</span>
-            <p class="step-text"><strong>We talk.</strong> Understand your goals, assess your starting point, confirm fit.</p>
-          </div>
-          <div class="step">
-            <span class="step-num">03</span>
-            <p class="step-text"><strong>Begin.</strong> Your first session is an assessment. Everything after builds on it.</p>
-          </div>
-        </div>
-      </div>
+  <!-- ─── SEC 6 — HOW THE LISTS WORK ─────────────────────── -->
+  <section id="format" style="padding:var(--pad-v) var(--pad-h);">
+    <div class="container"><h2>How the waitlists work.</h2></div>
+    <div class="steps">
+      <div><h3>Join a list.</h3><p>Choose online training or a group in your area. Joining is free and does not commit you to anything.</p></div>
+      <div><h3>Hear first.</h3><p>When an online program or a group near you is ready, the list is told before anyone else.</p></div>
+      <div><h3>Decide then.</h3><p>You see the subject, format and price before you sign up for training.</p></div>
     </div>
   </section>
 
@@ -686,11 +692,12 @@
   <!-- ─── SEC 8 — BEGIN TRAINING ─────────────────────────── -->
   <section id="cta" class="section--charcoal">
     <div class="centered">
-      <span class="eyebrow eyebrow--dark">Limited Availability</span>
       <h2>Begin Your Training.</h2>
-      <p>NW Kali accepts a limited number of private clients at any time. If you are ready to develop real capability, the next step is a brief conversation.</p>
-      <a href="/private-training/" class="btn btn--primary">Apply for Private Training</a>
-      <p class="cta-note">Serious inquiries only.</p>
+      <p>Tell us what you want to learn and where you are.</p>
+      <div class="btn-group" style="justify-content:center;">
+        <a href="mailto:contact@nwkali.com?subject=Training%20at%20NW%20Kali" class="btn btn--primary">Get in touch</a>
+        <a href="/group-training/#join" class="btn btn--ghost">Start a group in your area</a>
+      </div>
     </div>
   </section>
 
@@ -706,14 +713,16 @@
       </div>
       <div class="footer-nav">
         <div class="footer-nav-label">Site</div>
-        <nav class="footer-nav-links">
+        <nav class="footer-nav-links" aria-label="Footer">
           <a href="/">Home</a>
-          <a href="/legacy/">Legacy</a>
+          <a href="/online/">Online Training</a>
+          <a href="/group-training/">Group Training</a>
+          <a href="/private-training/#request">Private Training</a>
           <a href="/praxis/">Praxis</a>
-          <a href="/about/">About</a>
+          <a href="/legacy/">Legacy</a>
           <a href="/insights/">Insights</a>
           <a href="/gear/">Gear</a>
-          <a href="/private-training/">Request Training</a>
+          <a href="/about/">About</a>
         </nav>
       </div>
     </div>
@@ -724,11 +733,12 @@
   </footer>
 
   <!-- ─── SCROLL ARROW ──────────────────────────────────── -->
-  <a class="scroll-arrow" href="#capability" aria-label="Scroll down">
+  <a class="scroll-arrow" href="#train" aria-label="Scroll down">
     <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
       <polyline points="6 9 12 15 18 9"></polyline>
     </svg>
   </a>
 
+  <script src="/assets/site.js"></script>
 </body>
 </html>

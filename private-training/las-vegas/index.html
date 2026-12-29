@@ -467,24 +467,29 @@
       .modal-box { padding: 2.5rem 1.75rem; }
     }
   </style>
+  <link rel="stylesheet" href="/assets/site.css" />
 </head>
 <body>
 
   <!-- ─── NAV ─────────────────────────────────────────────── -->
   <header>
-    <nav>
+    <nav aria-label="Main">
       <div class="nav-inner">
         <img src="/images/american_flag menu.jpeg" alt="American Flag" style="height:24px;" />
-        <a href="/"><img src="/images/NW Kali Logo.jpeg" alt="NW Kali — Private Filipino Martial Arts Instruction Oregon &amp; Washington" style="height:52px;" /></a>
-        <ul class="nav-links">
-          <li><a href="/">Home</a></li>
-          <li><a href="/legacy/">Legacy</a></li>
+        <a href="/"><img src="/images/NW Kali Logo.jpeg" alt="NW Kali home" style="height:52px;" /></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <ul class="nav-links" id="site-menu">
+          <li><a href="/online/">Online</a></li>
+          <li><a href="/group-training/">Group</a></li>
           <li><a href="/praxis/">Praxis</a></li>
-          <li><a href="/about/">About</a></li>
+          <li><a href="/legacy/">Legacy</a></li>
+          <li><a href="/private-training/" class="active">Private</a></li>
           <li><a href="/insights/">Insights</a></li>
           <li><a href="/gear/">Gear</a></li>
-          <li><a href="/private-training/" class="active">Training</a></li>
-        </ul>        <a href="tel:8445535254" class="nav-phone">844-JKD-KALI</a>
+          <li><a href="/about/">About</a></li>
+          <li class="only-small"><a href="tel:8445535254">Call 844-JKD-KALI</a></li>
+        </ul>
+        <a href="tel:8445535254" class="nav-phone">844-JKD-KALI</a>
       </div>
     </nav>
   </header>
@@ -664,14 +669,16 @@
       </div>
       <div class="footer-nav">
         <div class="footer-nav-label">Site</div>
-        <nav class="footer-nav-links">
+        <nav class="footer-nav-links" aria-label="Footer">
           <a href="/">Home</a>
-          <a href="/legacy/">Legacy</a>
+          <a href="/online/">Online Training</a>
+          <a href="/group-training/">Group Training</a>
+          <a href="/private-training/#request">Private Training</a>
           <a href="/praxis/">Praxis</a>
-          <a href="/about/">About</a>
+          <a href="/legacy/">Legacy</a>
           <a href="/insights/">Insights</a>
           <a href="/gear/">Gear</a>
-          <a href="/private-training/">Private Training</a>
+          <a href="/about/">About</a>
         </nav>
       </div>
     </div>
@@ -742,5 +749,6 @@
     document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeModal(); });
   </script>
 
+  <script src="/assets/site.js"></script>
 </body>
 </html>

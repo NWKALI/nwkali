@@ -382,23 +382,27 @@
       .notify-btn { width: 100%; }
     }
   </style>
+  <link rel="stylesheet" href="/assets/site.css" />
 </head>
 <body>
 
   <!-- ─── NAV ────────────────────────────────────────────── -->
   <header>
-    <nav>
+    <nav aria-label="Main">
       <div class="nav-inner">
         <img src="/images/american_flag menu.jpeg" alt="American Flag" style="height:24px;" />
-        <a href="/"><img src="/images/NW Kali Logo.jpeg" alt="NW Kali — Private Filipino Martial Arts Instruction Oregon &amp; Washington" style="height:52px;" /></a>
-        <ul class="nav-links">
-          <li><a href="/">Home</a></li>
-          <li><a href="/legacy/">Legacy</a></li>
+        <a href="/"><img src="/images/NW Kali Logo.jpeg" alt="NW Kali home" style="height:52px;" /></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <ul class="nav-links" id="site-menu">
+          <li><a href="/online/">Online</a></li>
+          <li><a href="/group-training/">Group</a></li>
           <li><a href="/praxis/">Praxis</a></li>
-          <li><a href="/about/">About</a></li>
+          <li><a href="/legacy/">Legacy</a></li>
+          <li><a href="/private-training/">Private</a></li>
           <li><a href="/insights/">Insights</a></li>
           <li><a href="/gear/" class="active">Gear</a></li>
-          <li><a href="/private-training/">Training</a></li>
+          <li><a href="/about/">About</a></li>
+          <li class="only-small"><a href="tel:8445535254">Call 844-JKD-KALI</a></li>
         </ul>
         <a href="tel:8445535254" class="nav-phone">844-JKD-KALI</a>
       </div>
@@ -553,21 +557,16 @@
       <div class="notify-left">
         <h3>First to Know.</h3>
         <p>New gear, training events, and what's happening at NW Kali — delivered directly to your inbox.</p>
-        <form
-          name="gear-notify"
-          method="POST"
-          data-netlify="true"
-          netlify-honeypot="bot-field"
-          onsubmit="handleNotify(event)"
-        >
-          <input type="hidden" name="form-name" value="gear-notify" />
-          <p style="display:none;"><input name="bot-field" /></p>
+        <form id="gear-form" class="gear-notify" method="POST" action="https://api.web3forms.com/submit">
+          <input type="hidden" name="access_key" value="462dda14-d41c-4bf3-b1ad-5b367cc78719" />
+          <input type="hidden" name="subject" value="Gear and news signup" />
+          <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" aria-hidden="true" />
           <div class="notify-form">
-            <input type="email" name="email" class="notify-input" placeholder="your@email.com" required />
+            <input type="email" name="email" class="notify-input" placeholder="your@email.com" aria-label="Email address" required />
             <button type="submit" class="notify-btn">Notify Me</button>
           </div>
         </form>
-        <p class="notify-confirm" id="notify-confirm">You're on the list. We'll be in touch.</p>
+        <p class="notify-confirm" id="notify-confirm" role="status"></p>
       </div>
       
     </div>
@@ -585,14 +584,16 @@
       </div>
       <div class="footer-nav">
         <div class="footer-nav-label">Site</div>
-        <nav class="footer-nav-links">
+        <nav class="footer-nav-links" aria-label="Footer">
           <a href="/">Home</a>
-          <a href="/legacy/">Legacy</a>
+          <a href="/online/">Online Training</a>
+          <a href="/group-training/">Group Training</a>
+          <a href="/private-training/#request">Private Training</a>
           <a href="/praxis/">Praxis</a>
-          <a href="/about/">About</a>
+          <a href="/legacy/">Legacy</a>
           <a href="/insights/">Insights</a>
           <a href="/gear/">Gear</a>
-          <a href="/private-training/">Request Training</a>
+          <a href="/about/">About</a>
         </nav>
       </div>
     </div>
@@ -718,25 +719,17 @@
   </script>
 
   <script>
-    function handleNotify(e) {
+    document.getElementById('gear-form').addEventListener('submit', function (e) {
       e.preventDefault();
-      const form = e.target;
-      const data = new FormData(form);
-      fetch('/', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams(data).toString()
-      })
-      .then(() => {
-        form.style.display = 'none';
-        document.getElementById('notify-confirm').style.display = 'block';
-      })
-      .catch(() => {
-        form.style.display = 'none';
-        document.getElementById('notify-confirm').style.display = 'block';
-      });
-    }
+      var form = this, note = document.getElementById('notify-confirm');
+      note.style.display = 'block'; note.textContent = 'Sending…';
+      fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
+        .then(function (r) { return r.json(); })
+        .then(function (d) { if (!d.success) throw 0; form.style.display = 'none'; note.textContent = "You're on the list. We'll be in touch."; })
+        .catch(function () { note.textContent = 'That did not send. Please email contact@nwkali.com.'; });
+    });
   </script>
 
+  <script src="/assets/site.js"></script>
 </body>
 </html>

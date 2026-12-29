@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Praxis — Applied Self-Defense Training | Kali, JKD & Muay Thai | NW Kali</title>
-  <meta name="description" content="Applied self-defense training in Kali, JKD, Silat, and Muay Thai. Practical, private, immediately usable — one instructor, one client, by appointment in Oregon & Washington." />
+  <meta name="description" content="Applied self-defense training in Kali, JKD, Silat, and Muay Thai. Practical and immediately usable. Online and group waitlists are open, with private instruction by application." />
 
   <!-- Canonical -->
   <link rel="canonical" href="https://nwkali.com/praxis/" />
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nwkali.com/praxis/" />
   <meta property="og:title" content="Praxis — Applied Self-Defense Training | Kali, JKD & Muay Thai | NW Kali" />
-  <meta property="og:description" content="Applied self-defense training in Kali, JKD, Silat, and Muay Thai. Practical, private, immediately usable — one instructor, one client, by appointment in Oregon & Washington." />
+  <meta property="og:description" content="Applied self-defense training in Kali, JKD, Silat, and Muay Thai. Practical and immediately usable. Online and group waitlists are open, with private instruction by application." />
   <meta property="og:image" content="https://nwkali.com/images/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -22,7 +22,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Praxis — Applied Self-Defense Training | Kali, JKD & Muay Thai | NW Kali" />
-  <meta name="twitter:description" content="Applied self-defense training in Kali, JKD, Silat, and Muay Thai. Practical, private, immediately usable — one instructor, one client, by appointment in Oregon & Washington." />
+  <meta name="twitter:description" content="Applied self-defense training in Kali, JKD, Silat, and Muay Thai. Practical and immediately usable. Online and group waitlists are open, with private instruction by application." />
   <meta name="twitter:image" content="https://nwkali.com/images/og-image.jpg" />
   <style>
     :root {
@@ -442,24 +442,29 @@
       .nav-links { display: none; }
     }
   </style>
+  <link rel="stylesheet" href="/assets/site.css" />
 </head>
 <body>
 
   <!-- ─── NAV ────────────────────────────────────────────── -->
   <header>
-    <nav>
+    <nav aria-label="Main">
       <div class="nav-inner">
         <img src="/images/american_flag menu.jpeg" alt="American Flag" style="height:24px;" />
-        <a href="/"><img src="/images/NW Kali Logo.jpeg" alt="NW Kali — Private Filipino Martial Arts Instruction Oregon &amp; Washington" style="height:52px;" /></a>
-        <ul class="nav-links">
-          <li><a href="/">Home</a></li>
-          <li><a href="/legacy/">Legacy</a></li>
+        <a href="/"><img src="/images/NW Kali Logo.jpeg" alt="NW Kali home" style="height:52px;" /></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <ul class="nav-links" id="site-menu">
+          <li><a href="/online/">Online</a></li>
+          <li><a href="/group-training/">Group</a></li>
           <li><a href="/praxis/" class="active">Praxis</a></li>
-          <li><a href="/about/">About</a></li>
+          <li><a href="/legacy/">Legacy</a></li>
+          <li><a href="/private-training/">Private</a></li>
           <li><a href="/insights/">Insights</a></li>
           <li><a href="/gear/">Gear</a></li>
-          <li><a href="/private-training/">Training</a></li>
-        </ul>        <span class="nav-phone">844-JKD-KALI</span>
+          <li><a href="/about/">About</a></li>
+          <li class="only-small"><a href="tel:8445535254">Call 844-JKD-KALI</a></li>
+        </ul>
+        <a href="tel:8445535254" class="nav-phone">844-JKD-KALI</a>
       </div>
     </nav>
   </header>
@@ -485,13 +490,13 @@
       <div>
         <span class="eyebrow">Praxis Track · Applied Self-Defense</span>
         <h2>In A Real Encounter, You Perform What Your Body Knows.</h2>
-        <p class="sec2-lead">Private, outcomes-focused self-defense training for professionals who need real-world capability — not theory, not sport, not a belt.</p>
+        <p class="sec2-lead">Outcomes-focused self-defense training for professionals who need real-world capability — not theory, not sport, not a belt.</p>
         <p class="body">The Praxis track distills the most applicable elements of Kali, Panantukan, JKD, Silat, and Muay Thai into a direct, outcome-focused curriculum. No rank system. No competition preparation. The emphasis is entirely on functional outcomes — what works, why it works, and how to access it under real conditions.</p>
         <div class="btn-group">
-          <a href="/private-training/?track=praxis" class="btn btn--primary">Apply for Praxis Training</a>
+          <a href="#train" class="btn btn--primary">Ways to Train Praxis</a>
           <a href="#sec5" class="btn btn--ghost">See What's Covered →</a>
         </div>
-        <p class="sec2-footnote">Limited private training spots available. Serious inquiries only.</p>
+        <p class="sec2-footnote">Online and group waitlists are open.</p>
       </div>
       <div>
         <img src="/images/praxispic.jpg" alt="Sifu Christopher Clarke demonstrating self-defense force-on-force training with airsoft against knife attack — Praxis NW Kali" />
@@ -598,28 +603,29 @@
     </div>
   </section>
 
-  <!-- ─── SEC 7 — SIMPLE. PRIVATE. PERSONALIZED. ────────── -->
-  <section id="sec7" class="section--linen">
-    <div class="centered">
-      <span class="eyebrow">The Process</span>
-      <h2 class="allcaps">Simple. Private. Personalized.</h2>
-      <p class="subtext">Getting started is a conversation, not a transaction. Here is how it works.</p>
-    </div>
-    <div class="process-grid">
-      <div class="process-step">
-        <div class="process-num">01</div>
-        <div class="process-label">Submit an Inquiry</div>
-        <p class="process-body">A brief form — no commitment. Tell us about your background and what you are looking to develop.</p>
+  <section id="train" class="section--linen">
+    <div class="ways">
+      <div class="ways-head">
+        <h2>Ways to train Praxis.</h2>
+        <p>Learn online, train in person, or apply for private instruction.</p>
       </div>
-      <div class="process-step">
-        <div class="process-num">02</div>
-        <div class="process-label">Introductory Conversation</div>
-        <p class="process-body">We talk. You ask questions, we ask questions. If there is a genuine fit, we schedule your first session.</p>
+      <div class="ways-main">
+        <div class="way">
+          <div class="way-tag">Start your training</div>
+          <h3>Train online</h3>
+          <p>Praxis lessons packaged one practical subject at a time, and Legacy presentations that build in order.</p>
+          <a href="/online/?track=praxis" class="btn btn--primary">Learn how</a>
+        </div>
+        <div class="way">
+          <div class="way-tag">In-person training</div>
+          <h3>Semi-private or group instruction</h3>
+          <p>Tell us where you are and what you want to learn.</p>
+          <a href="/group-training/?track=praxis#join" class="btn btn--primary">Find training partners in your area</a>
+        </div>
       </div>
-      <div class="process-step">
-        <div class="process-num">03</div>
-        <div class="process-label">Begin Training</div>
-        <p class="process-body">Your first session is an assessment and orientation. From that point, every session is built specifically around you.</p>
+      <div class="way-private">
+        <p><strong>Private training</strong> is available by application.</p>
+        <a href="/private-training/?track=praxis">About private training</a>
       </div>
     </div>
   </section>
@@ -627,11 +633,10 @@
   <!-- ─── SEC 8 — TRAIN BEFORE YOU NEED IT ──────────────── -->
   <section id="sec8" class="section--charcoal">
     <div class="centered">
-      <span class="eyebrow">Limited Availability</span>
       <h2 class="allcaps">Train Before You Need It.</h2>
-      <p>Self-defense is a perishable skill. Train it, or lose it. NW Kali accepts a limited number of private Praxis students at any time. The next step is a brief conversation.</p>
-      <a href="/private-training/?track=praxis" class="btn btn--primary">Apply for Praxis Training</a>
-      <p class="cta-footnote">Limited private training spots available. Serious inquiries only.</p>
+      <p>Self-defense is a perishable skill. Train it, or lose it. Join the online waitlist, add your area to the group list, or apply for private training.</p>
+      <a href="#train" class="btn btn--primary">Ways to Train Praxis</a>
+      
     </div>
   </section>
 
@@ -641,20 +646,22 @@
       <div class="footer-brand">
         <div class="footer-brand-name">NW KALI</div>
         <div class="footer-brand-meta">
-          <a href="tel:8445353254">844-JKD-KALI</a><br>
+          <a href="tel:8445535254">844-JKD-KALI</a><br>
           <a href="mailto:contact@nwkali.com">contact@nwkali.com</a>
         </div>
       </div>
       <div class="footer-nav">
         <div class="footer-nav-label">Site</div>
-        <nav class="footer-nav-links">
+        <nav class="footer-nav-links" aria-label="Footer">
           <a href="/">Home</a>
-          <a href="/legacy/">Legacy</a>
+          <a href="/online/">Online Training</a>
+          <a href="/group-training/">Group Training</a>
+          <a href="/private-training/#request">Private Training</a>
           <a href="/praxis/">Praxis</a>
-          <a href="/about/">About</a>
+          <a href="/legacy/">Legacy</a>
           <a href="/insights/">Insights</a>
           <a href="/gear/">Gear</a>
-          <a href="/private-training/">Request Training</a>
+          <a href="/about/">About</a>
         </nav>
       </div>
     </div>
@@ -671,5 +678,6 @@
     </svg>
   </a>
 
+  <script src="/assets/site.js"></script>
 </body>
 </html>

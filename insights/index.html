@@ -527,24 +527,29 @@
       .insights-watermark { font-size: 52px; }
     }
   </style>
+  <link rel="stylesheet" href="/assets/site.css" />
 </head>
 <body>
 
   <!-- ─── NAV ────────────────────────────────────────────── -->
   <header>
-    <nav>
+    <nav aria-label="Main">
       <div class="nav-inner">
         <img src="/images/american_flag menu.jpeg" alt="American Flag" style="height:24px;" />
-        <a href="/"><img src="/images/NW Kali Logo.jpeg" alt="NW Kali — Private Filipino Martial Arts Instruction Oregon &amp; Washington" style="height:52px;" /></a>
-        <ul class="nav-links">
-          <li><a href="/">Home</a></li>
-          <li><a href="/legacy/">Legacy</a></li>
+        <a href="/"><img src="/images/NW Kali Logo.jpeg" alt="NW Kali home" style="height:52px;" /></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <ul class="nav-links" id="site-menu">
+          <li><a href="/online/">Online</a></li>
+          <li><a href="/group-training/">Group</a></li>
           <li><a href="/praxis/">Praxis</a></li>
-          <li><a href="/about/">About</a></li>
+          <li><a href="/legacy/">Legacy</a></li>
+          <li><a href="/private-training/">Private</a></li>
           <li><a href="/insights/" class="active">Insights</a></li>
           <li><a href="/gear/">Gear</a></li>
-          <li><a href="/private-training/">Training</a></li>
-        </ul>        <span class="nav-phone">844-JKD-KALI</span>
+          <li><a href="/about/">About</a></li>
+          <li class="only-small"><a href="tel:8445535254">Call 844-JKD-KALI</a></li>
+        </ul>
+        <a href="tel:8445535254" class="nav-phone">844-JKD-KALI</a>
       </div>
     </nav>
   </header>
@@ -694,10 +699,10 @@
       <div class="cta-strip-left">
         <span class="eyebrow eyebrow--muted">Ready to Train?</span>
         <h2>Reading About It Is the Beginning.</h2>
-        <p>NW Kali accepts a limited number of private clients — Praxis or Legacy. The next step is a conversation.</p>
+        <p>Join the online waitlist, add your area to the group list, or apply for private training.</p>
       </div>
       <div class="cta-strip-right">
-        <a href="/private-training/" class="btn btn--primary">Apply for Private Training</a>
+        <a href="/#train" class="btn btn--primary">Find your way to train</a>
         <a href="/praxis/" class="btn btn--ghost">Explore Praxis →</a>
       </div>
     </div>
@@ -709,21 +714,23 @@
       <div class="footer-brand">
         <div class="footer-brand-name">NW KALI</div>
         <div class="footer-brand-meta">
-          <a href="tel:8445353254">844-JKD-KALI</a><br>
+          <a href="tel:8445535254">844-JKD-KALI</a><br>
           <a href="mailto:contact@nwkali.com">contact@nwkali.com</a>
         </div>
       </div>
       <div class="footer-nav">
         <div class="footer-nav-label">Site</div>
-        <div class="footer-nav-links">
+        <nav class="footer-nav-links" aria-label="Footer">
           <a href="/">Home</a>
-          <a href="/legacy/">Legacy</a>
+          <a href="/online/">Online Training</a>
+          <a href="/group-training/">Group Training</a>
+          <a href="/private-training/#request">Private Training</a>
           <a href="/praxis/">Praxis</a>
-          <a href="/about/">About</a>
+          <a href="/legacy/">Legacy</a>
           <a href="/insights/">Insights</a>
           <a href="/gear/">Gear</a>
-          <a href="/private-training/">Request Training</a>
-        </div>
+          <a href="/about/">About</a>
+        </nav>
       </div>
     </div>
     <div class="footer-bottom">
@@ -755,5 +762,6 @@
     });
   </script>
 
+  <script src="/assets/site.js"></script>
 </body>
 </html>

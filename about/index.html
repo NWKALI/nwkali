@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About NW Kali — Sifu Christopher Clarke · Inosanto Lineage FMA & JKD</title>
-  <meta name="description" content="NW Kali was founded by Sifu Christopher Clarke, Full Instructor under Master Inosanto since 1998. Private FMA and JKD instruction in Oregon & Washington since 1987." />
+  <meta name="description" content="NW Kali was founded by Sifu Christopher Clarke, Full Instructor under Master Inosanto since 1998. FMA and JKD instruction in Oregon & Washington since 1987." />
 
   <!-- Canonical -->
   <link rel="canonical" href="https://nwkali.com/about/" />
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nwkali.com/about/" />
   <meta property="og:title" content="About NW Kali — Sifu Christopher Clarke · Inosanto Lineage FMA & JKD" />
-  <meta property="og:description" content="NW Kali was founded by Sifu Christopher Clarke, Full Instructor under Master Inosanto since 1998. Private FMA and JKD instruction in Oregon & Washington since 1987." />
+  <meta property="og:description" content="NW Kali was founded by Sifu Christopher Clarke, Full Instructor under Master Inosanto since 1998. FMA and JKD instruction in Oregon & Washington since 1987." />
   <meta property="og:image" content="https://nwkali.com/images/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -22,7 +22,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="About NW Kali — Sifu Christopher Clarke · Inosanto Lineage FMA & JKD" />
-  <meta name="twitter:description" content="NW Kali was founded by Sifu Christopher Clarke, Full Instructor under Master Inosanto since 1998. Private FMA and JKD instruction in Oregon & Washington since 1987." />
+  <meta name="twitter:description" content="NW Kali was founded by Sifu Christopher Clarke, Full Instructor under Master Inosanto since 1998. FMA and JKD instruction in Oregon & Washington since 1987." />
   <meta name="twitter:image" content="https://nwkali.com/images/og-image.jpg" />
 
   <!-- Schema -->
@@ -477,24 +477,29 @@
       .nav-links { display: none; }
     }
   </style>
+  <link rel="stylesheet" href="/assets/site.css" />
 </head>
 <body>
 
   <!-- ─── NAV ────────────────────────────────────────────── -->
   <header>
-    <nav>
+    <nav aria-label="Main">
       <div class="nav-inner">
         <img src="/images/american_flag menu.jpeg" alt="American Flag" style="height:24px;" />
-        <a href="/"><img src="/images/NW Kali Logo.jpeg" alt="NW Kali — Private Filipino Martial Arts Instruction Oregon &amp; Washington" style="height:52px;" /></a>
-        <ul class="nav-links">
-          <li><a href="/">Home</a></li>
-          <li><a href="/legacy/">Legacy</a></li>
+        <a href="/"><img src="/images/NW Kali Logo.jpeg" alt="NW Kali home" style="height:52px;" /></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <ul class="nav-links" id="site-menu">
+          <li><a href="/online/">Online</a></li>
+          <li><a href="/group-training/">Group</a></li>
           <li><a href="/praxis/">Praxis</a></li>
-          <li><a href="/about/" class="active">About</a></li>
+          <li><a href="/legacy/">Legacy</a></li>
+          <li><a href="/private-training/">Private</a></li>
           <li><a href="/insights/">Insights</a></li>
           <li><a href="/gear/">Gear</a></li>
-          <li><a href="/private-training/">Training</a></li>
-        </ul>        <span class="nav-phone">844-JKD-KALI</span>
+          <li><a href="/about/" class="active">About</a></li>
+          <li class="only-small"><a href="tel:8445535254">Call 844-JKD-KALI</a></li>
+        </ul>
+        <a href="tel:8445535254" class="nav-phone">844-JKD-KALI</a>
       </div>
     </nav>
   </header>
@@ -672,8 +677,8 @@
         <span class="eyebrow">NW Kali</span>
         <h2>NW Kali</h2>
         <p class="sec7-subtitle">A closer look</p>
-        <p>See the art in motion — private instruction, real technique, and the standard of training that has defined NW Kali for nearly four decades. When you are ready to begin, the next step is a conversation.</p>
-        <a href="/private-training/" class="btn btn--primary" style="align-self:flex-start;">Apply for Private Training</a>
+        <p>See the art in motion — private instruction, real technique, and the standard of training that has defined NW Kali for nearly four decades. When you are ready to begin, choose online, group or private training.</p>
+        <a href="/#train" class="btn btn--primary" style="align-self:flex-start;">Find your way to train</a>
         <a href="/praxis/" class="btn btn--ghost" style="align-self:flex-start;">Explore Praxis →</a>
       </div>
     </div>
@@ -685,20 +690,22 @@
       <div class="footer-brand">
         <div class="footer-brand-name">NW KALI</div>
         <div class="footer-brand-meta">
-          <a href="tel:8445353254">844-JKD-KALI</a><br>
+          <a href="tel:8445535254">844-JKD-KALI</a><br>
           <a href="mailto:contact@nwkali.com">contact@nwkali.com</a>
         </div>
       </div>
       <div class="footer-nav">
         <div class="footer-nav-label">Site</div>
-        <nav class="footer-nav-links">
+        <nav class="footer-nav-links" aria-label="Footer">
           <a href="/">Home</a>
-          <a href="/legacy/">Legacy</a>
+          <a href="/online/">Online Training</a>
+          <a href="/group-training/">Group Training</a>
+          <a href="/private-training/#request">Private Training</a>
           <a href="/praxis/">Praxis</a>
-          <a href="/about/">About</a>
+          <a href="/legacy/">Legacy</a>
           <a href="/insights/">Insights</a>
           <a href="/gear/">Gear</a>
-          <a href="/private-training/">Request Training</a>
+          <a href="/about/">About</a>
         </nav>
       </div>
     </div>
@@ -715,5 +722,6 @@
     </svg>
   </a>
 
+  <script src="/assets/site.js"></script>
 </body>
 </html>

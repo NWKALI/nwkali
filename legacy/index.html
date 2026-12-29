@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Legacy — The Full Inosanto FMA & JKD Curriculum | NW Kali</title>
-  <meta name="description" content="The complete Inosanto FMA/JKD curriculum from foundations to instructor rank. Private, one-on-one instruction in Filipino Martial Arts, JKD, Silat, and Muay Thai — Oregon & Washington." />
+  <meta name="description" content="The complete Inosanto FMA/JKD curriculum from foundations to instructor rank. Filipino Martial Arts, JKD, Silat, and Muay Thai. Online and group waitlists are open, with private instruction by application." />
 
   <!-- Canonical -->
   <link rel="canonical" href="https://nwkali.com/legacy/" />
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nwkali.com/legacy/" />
   <meta property="og:title" content="Legacy — The Full Inosanto FMA & JKD Curriculum | NW Kali" />
-  <meta property="og:description" content="The complete Inosanto FMA/JKD curriculum from foundations to instructor rank. Private, one-on-one instruction in Filipino Martial Arts, JKD, Silat, and Muay Thai — Oregon & Washington." />
+  <meta property="og:description" content="The complete Inosanto FMA/JKD curriculum from foundations to instructor rank. Filipino Martial Arts, JKD, Silat, and Muay Thai. Online and group waitlists are open, with private instruction by application." />
   <meta property="og:image" content="https://nwkali.com/images/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -22,7 +22,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Legacy — The Full Inosanto FMA & JKD Curriculum | NW Kali" />
-  <meta name="twitter:description" content="The complete Inosanto FMA/JKD curriculum from foundations to instructor rank. Private, one-on-one instruction in Filipino Martial Arts, JKD, Silat, and Muay Thai — Oregon & Washington." />
+  <meta name="twitter:description" content="The complete Inosanto FMA/JKD curriculum from foundations to instructor rank. Filipino Martial Arts, JKD, Silat, and Muay Thai. Online and group waitlists are open, with private instruction by application." />
   <meta name="twitter:image" content="https://nwkali.com/images/og-image.jpg" />
   <style>
     :root {
@@ -475,26 +475,29 @@
       .nav-right { display: none; }
     }
   </style>
+  <link rel="stylesheet" href="/assets/site.css" />
 </head>
 <body>
 
   <!-- ─── NAV ────────────────────────────────────────────── -->
   <header>
-    <nav>
+    <nav aria-label="Main">
       <div class="nav-inner">
         <img src="/images/american_flag menu.jpeg" alt="American Flag" style="height:24px;" />
-        <a href="/"><img src="/images/NW Kali Logo.jpeg" alt="NW Kali — Private Filipino Martial Arts Instruction Oregon &amp; Washington" style="height:52px;" /></a>
-        <ul class="nav-links">
-          <li><a href="/">Home</a></li>
-          <li><a href="/legacy/" class="active">Legacy</a></li>
+        <a href="/"><img src="/images/NW Kali Logo.jpeg" alt="NW Kali home" style="height:52px;" /></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <ul class="nav-links" id="site-menu">
+          <li><a href="/online/">Online</a></li>
+          <li><a href="/group-training/">Group</a></li>
           <li><a href="/praxis/">Praxis</a></li>
-          <li><a href="/about/">About</a></li>
+          <li><a href="/legacy/" class="active">Legacy</a></li>
+          <li><a href="/private-training/">Private</a></li>
           <li><a href="/insights/">Insights</a></li>
           <li><a href="/gear/">Gear</a></li>
-          <li><a href="/private-training/">Training</a></li>
-        </ul>        <div class="nav-right">
-          <span class="nav-phone">844-JKD-KALI</span>
-        </div>
+          <li><a href="/about/">About</a></li>
+          <li class="only-small"><a href="tel:8445535254">Call 844-JKD-KALI</a></li>
+        </ul>
+        <a href="tel:8445535254" class="nav-phone">844-JKD-KALI</a>
       </div>
     </nav>
   </header>
@@ -525,7 +528,7 @@
       <p class="sec2-lead">Foundational principles to advanced concepts, movement, traditions and philosophy.</p>
       <p>Presented as it was learned, in-depth, with the spirit and culture that embody the techniques. Filipino Martial Arts, Jun Fan / JKD, Maphilindo Silat, and Muay Thai — taught in sequence, with depth, with philosophy and culture alongside every technique.</p>
       <div class="btn-group">
-        <a href="/private-training/?track=legacy" class="btn btn--primary">Apply for Legacy Training</a>
+        <a href="#train" class="btn btn--primary">Ways to Train Legacy</a>
         <a href="#sec4" class="btn btn--ghost">Explore the Disciplines →</a>
       </div>
       <p class="sec2-footnote">Structured progression. Authentic lineage.</p>
@@ -673,13 +676,40 @@
     </div>
   </section>
 
+  <section id="train" class="section--linen">
+    <div class="ways">
+      <div class="ways-head">
+        <h2>Ways to train Legacy.</h2>
+        <p>Learn online, train in person, or apply for private instruction.</p>
+      </div>
+      <div class="ways-main">
+        <div class="way">
+          <div class="way-tag">Start your training</div>
+          <h3>Train online</h3>
+          <p>Praxis lessons packaged one practical subject at a time, and Legacy presentations that build in order.</p>
+          <a href="/online/?track=legacy" class="btn btn--primary">Learn how</a>
+        </div>
+        <div class="way">
+          <div class="way-tag">In-person training</div>
+          <h3>Semi-private or group instruction</h3>
+          <p>Tell us where you are and what you want to learn.</p>
+          <a href="/group-training/?track=legacy#join" class="btn btn--primary">Find training partners in your area</a>
+        </div>
+      </div>
+      <div class="way-private">
+        <p><strong>Private training</strong> is available by application.</p>
+        <a href="/private-training/?track=legacy">About private training</a>
+      </div>
+    </div>
+  </section>
+
   <!-- ─── SEC 11 — CTA ────────────────────────────────────── -->
   <section id="sec11" class="section--charcoal">
     <div class="centered">
       <span class="eyebrow eyebrow--dark">Legacy Track</span>
       <h2>The Art Is Here. The Question Is Whether You Are.</h2>
-      <p>Authentic lineage instruction in Filipino Martial Arts, JKD, Silat, and Muay Thai — taught privately from foundations to Instructor level. NW Kali accepts a limited number of Legacy students at any time.</p>
-      <a href="/private-training/?track=legacy" class="btn btn--primary">Apply for Legacy Training</a>
+      <p>Authentic lineage instruction in Filipino Martial Arts, JKD, Silat, and Muay Thai — taught from foundations to Instructor level. Join the online waitlist, add your area to the group list, or apply for private training.</p>
+      <a href="#train" class="btn btn--primary">Ways to Train Legacy</a>
       <p class="cta-footnote">Serious students only.</p>
     </div>
   </section>
@@ -690,20 +720,22 @@
       <div class="footer-brand">
         <div class="footer-brand-name">NW KALI</div>
         <div class="footer-brand-meta">
-          <a href="tel:8445353254">844-JKD-KALI</a><br>
+          <a href="tel:8445535254">844-JKD-KALI</a><br>
           <a href="mailto:contact@nwkali.com">contact@nwkali.com</a>
         </div>
       </div>
       <div class="footer-nav">
         <div class="footer-nav-label">Site</div>
-        <nav class="footer-nav-links">
+        <nav class="footer-nav-links" aria-label="Footer">
           <a href="/">Home</a>
-          <a href="/legacy/">Legacy</a>
+          <a href="/online/">Online Training</a>
+          <a href="/group-training/">Group Training</a>
+          <a href="/private-training/#request">Private Training</a>
           <a href="/praxis/">Praxis</a>
-          <a href="/about/">About</a>
+          <a href="/legacy/">Legacy</a>
           <a href="/insights/">Insights</a>
           <a href="/gear/">Gear</a>
-          <a href="/private-training/">Request Training</a>
+          <a href="/about/">About</a>
         </nav>
       </div>
     </div>
@@ -719,5 +751,6 @@
     </svg>
   </a>
 
+  <script src="/assets/site.js"></script>
 </body>
 </html>

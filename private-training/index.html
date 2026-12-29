@@ -593,24 +593,30 @@
       .advantages-grid { grid-template-columns: 1fr; }
     }
   </style>
+  <link rel="stylesheet" href="/assets/site.css" />
 </head>
 <body>
 
   <!-- ─── NAV ─────────────────────────────────────────────── -->
   <header>
-    <nav>
+    <nav aria-label="Main">
       <div class="nav-inner">
         <img src="/images/american_flag menu.jpeg" alt="American Flag" style="height:24px;" />
-        <a href="/"><img src="/images/NW Kali Logo.jpeg" alt="NW Kali — Private Filipino Martial Arts Instruction Oregon &amp; Washington" style="height:52px;" /></a>
-        <ul class="nav-links">
-          <li><a href="/">Home</a></li>
-          <li><a href="/legacy/">Legacy</a></li>
+        <a href="/"><img src="/images/NW Kali Logo.jpeg" alt="NW Kali home" style="height:52px;" /></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <ul class="nav-links" id="site-menu">
+          <li><a href="/online/">Online</a></li>
+          <li><a href="/group-training/">Group</a></li>
           <li><a href="/praxis/">Praxis</a></li>
-          <li><a href="/about/">About</a></li>
+          <li><a href="/legacy/">Legacy</a></li>
+          <li><a href="/private-training/" class="active">Private</a></li>
           <li><a href="/insights/">Insights</a></li>
           <li><a href="/gear/">Gear</a></li>
-          <li><a href="/private-training/" class="active">Training</a></li>
-        </ul><a href="tel:8445535254" class="nav-phone">844-JKD-KALI</a>      </div>
+          <li><a href="/about/">About</a></li>
+          <li class="only-small"><a href="tel:8445535254">Call 844-JKD-KALI</a></li>
+        </ul>
+        <a href="tel:8445535254" class="nav-phone">844-JKD-KALI</a>
+      </div>
     </nav>
   </header>
 
@@ -622,8 +628,9 @@
         <span class="eyebrow">Private Instruction · By Appointment</span>
         <h1>Private Self-Defense &amp; Martial Arts Instruction.</h1>
         <p class="hero-sub">Instructor-led private training in Filipino Martial Arts, JKD, Silat, and Muay Thai for committed students, professionals, and those seeking practical self-defense capability through structured, appointment-based instruction.</p>
+        <p style="font-size:18px;font-weight:700;font-style:italic;margin-bottom:1.75rem;">Private training is a premium commitment. Rates are shared on inquiry.</p>
         <div class="hero-cta-group">
-          <a href="#cities" class="btn btn--primary">Apply for Training</a>
+          <a href="#request" class="btn btn--primary">Apply for Training</a>
         </div>
       </div>
       <div class="hero-watermark">
@@ -682,6 +689,36 @@
           <p>Structured development along the Praxis or Legacy path — with deliberate advancement at every stage.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ─── INQUIRY FORM ──────────────────────────────────────── -->
+  <section id="request">
+    <div class="join">
+      <div class="join-copy">
+        <h2>Request private training.</h2>
+        <p>Submissions are reviewed before any response is issued. If there is availability and alignment, you will hear back directly.</p>
+        <p>Looking for another way in? <a href="/online/" style="text-decoration:underline;">Train online</a> or <a href="/group-training/" style="text-decoration:underline;">join a group list</a>.</p>
+      </div>
+      <form class="wl" id="private-form" method="POST" action="https://api.web3forms.com/submit" data-done="Your request has been received and will be reviewed. If there is availability and alignment, you will hear back directly.">
+        <input type="hidden" name="access_key" value="462dda14-d41c-4bf3-b1ad-5b367cc78719" />
+        <input type="hidden" name="subject" value="New Private Training Request" />
+        <input type="checkbox" name="botcheck" class="trap" tabindex="-1" aria-hidden="true" />
+        <div><label for="name">Name</label><input type="text" id="name" name="name" required autocomplete="name" /></div>
+        <div><label for="phone">Phone</label><input type="tel" id="phone" name="phone" required autocomplete="tel" /></div>
+        <div><label for="email">Email</label><input type="email" id="email" name="email" required autocomplete="email" /></div>
+        <div><label for="location">Nearest region</label><select id="location" name="location" required><option value="" disabled selected>Choose one</option><option value="Seattle">Seattle</option><option value="Portland">Portland</option><option value="Salt Lake City">Salt Lake City</option><option value="Las Vegas">Las Vegas</option><option value="Another area">Another area</option></select></div>
+        <div class="full"><label for="track">Track interest</label><select id="track" name="track" required><option value="" disabled selected>Choose one</option><option value="Praxis">Praxis — Applied Self-Defense</option><option value="Legacy">Legacy — The Full Curriculum</option><option value="Not Sure">Not Sure</option></select></div>
+        <div class="full"><label for="background">Martial arts background <i>(optional)</i></label><input type="text" id="background" name="background" /></div>
+        <div class="full"><label for="goals">Training goals</label><textarea id="goals" name="goals" required></textarea></div>
+        <div class="full"><label for="availability">Availability <i>(optional)</i></label><input type="text" id="availability" name="availability" /></div>
+
+        <div class="full">
+          <button type="submit">Submit request</button>
+          <p class="wl-status" role="status"></p>
+          <small>We use your details to answer this request. See the <a href="/privacy/">Privacy Policy</a>.</small>
+        </div>
+      </form>
     </div>
   </section>
 
@@ -778,9 +815,9 @@
     <div class="centered">
       <span class="eyebrow" style="color:var(--crimson-mid);">Limited Availability</span>
       <h2>Serious Training Requires Commitment.</h2>
-      <p>Select a training region to begin the consultation process. NW Kali accepts a limited number of private clients at any time.</p>
+      <p>Send a request to begin the consultation process. NW Kali accepts a limited number of private clients at any time.</p>
       <div class="cta-btn-group">
-        <a href="#cities" class="btn btn--primary">Select Your Region</a>
+        <a href="#request" class="btn btn--primary">Apply for Training</a>
         <a href="/legacy/" class="btn btn--secondary--light">Explore the Curriculum</a>
       </div>
       <p class="cta-note">Serious inquiries only.</p>
@@ -800,14 +837,16 @@
       </div>
       <div class="footer-nav">
         <div class="footer-nav-label">Site</div>
-        <nav class="footer-nav-links">
+        <nav class="footer-nav-links" aria-label="Footer">
           <a href="/">Home</a>
-          <a href="/legacy/">Legacy</a>
+          <a href="/online/">Online Training</a>
+          <a href="/group-training/">Group Training</a>
+          <a href="/private-training/#request">Private Training</a>
           <a href="/praxis/">Praxis</a>
-          <a href="/about/">About</a>
+          <a href="/legacy/">Legacy</a>
           <a href="/insights/">Insights</a>
           <a href="/gear/">Gear</a>
-          <a href="/private-training/">Private Training</a>
+          <a href="/about/">About</a>
         </nav>
       </div>
     </div>
@@ -817,5 +856,6 @@
     </div>
   </footer>
 
+  <script src="/assets/site.js"></script>
 </body>
 </html>
