@@ -260,8 +260,6 @@
     .product-footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: auto; }
     .product-price { font-size: 22px; font-weight: 900; font-style: italic; color: var(--charcoal); letter-spacing: -0.5px; }
 
-    /* Shopify Buy Button container styling */
-    .shopify-buy-btn-wrapper { display: flex; align-items: center; }
 
     #sec5 { background: var(--white); }
     .explainer-box { max-width: 780px; margin: 0 auto; border: 1px solid #ddd; padding: 2.5rem 3rem; }
@@ -381,6 +379,35 @@
       .notify-form { flex-direction: column; }
       .notify-btn { width: 100%; }
     }
+
+    /* Gear: picture slider and layout */
+    .product-wide { max-width: 1200px; margin: 0 auto 1.5rem; }
+    .product-card--wide { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+    .product-card--wide .product-body { padding: 2rem; justify-content: center; }
+    .product-card--wide .product-body h3 { font-size: 26px; }
+    .product-card--wide .product-desc { flex: none; }
+    .product-card--wide .product-footer { margin-top: 0; }
+    .product-grid > *, .product-wide > * { min-width: 0; }
+    .product-grid--pair { grid-template-columns: 1fr 1fr; }
+    .product-section-header--next { margin-top: 4rem; }
+    .shots { position: relative; background: #e8e4e1; }
+    .shots img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+    .product-card--wide .shots img { aspect-ratio: 2; }
+    .track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+    .track::-webkit-scrollbar { display: none; }
+    .shot { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; }
+    .arrow { position: absolute; top: calc(50% - 46px); width: 44px; height: 44px; border: 0; background: rgba(255,255,255,.88); color: #111; font: 400 28px/1 Arial, Helvetica, sans-serif; cursor: pointer; }
+    .arrow:hover { background: #fff; }
+    .prev { left: 0; } .next { right: 0; }
+    .picks { display: flex; background: #fff; border-bottom: 1px solid #ddd; }
+    .picks button { flex: 1; min-height: 44px; border: 0; border-bottom: 3px solid transparent; background: none; color: #444; font: 700 14px Arial, Helvetica, sans-serif; cursor: pointer; }
+    .picks button[aria-pressed="true"] { color: #8B1A1A; border-color: #8B1A1A; }
+    .product-desc { font-size: 15px; line-height: 1.6; color: #444; }
+    .explainer-box p, .explainer-step { font-size: 15px; }
+    .buy { min-height: 44px; display: inline-flex; align-items: center; font-size: 14px; }
+    @media (max-width: 1024px) { .product-card--wide { grid-template-columns: minmax(0, 1fr); } }
+    @media (max-width: 640px) { .product-grid--pair { grid-template-columns: minmax(0, 1fr); } }
+    @media (prefers-reduced-motion: no-preference) { .track { scroll-behavior: smooth; } }
   </style>
   <link rel="stylesheet" href="/assets/site.css" />
 </head>
@@ -424,66 +451,92 @@
     <div class="intro-strip">
       <div class="intro-quote">Quality Gear for Quality Training.</div>
       <div class="intro-meta">
-        <div class="intro-meta-line">Fulfilled via <span>Shopify</span></div>
-        <div class="intro-meta-line">Ships within <span>5 business days</span></div>
-        <div class="intro-meta-line">Secure checkout</div>
+        <div class="intro-meta-line">Ships within the <span>USA only</span></div>
+        <div class="intro-meta-line">Secure checkout by <span>Square</span></div>
       </div>
     </div>
   </section>
 
-  <!-- ─── SEC 3 — APPAREL ────────────────────────────────── -->
+  <!-- ─── SEC 3 — TEES AND HOODIES ─────────────────────── -->
   <section id="sec3">
     <div class="product-section-header">
       <span class="eyebrow">Apparel</span>
-      <h2 class="allcaps">NW Kali Apparel</h2>
+      <h2 class="allcaps">Tees</h2>
     </div>
-    <div class="product-grid">
-
-      <!-- Grey Full-Back Short Sleeve Tee -->
-      <div class="product-card">
-        <img src="/images/daans back.jpeg" alt="NW Kali Training Tee" style="width:100%;height:260px;object-fit:cover;display:block;" />
+    <div class="product-wide">
+      <div class="product-card product-card--wide" id="five-logo-design">
+        <div class="shots" data-slider><div class="track" tabindex="0" aria-label="Five Logo Design pictures"><div class="shot" role="group" aria-label="Black/Red"><img src="/images/gear/five-logo-design-black-red.jpg" alt="Five Logo Design tee in black and red, front and back" loading="lazy" /></div><div class="shot" role="group" aria-label="Navy/Gold"><img src="/images/gear/five-logo-design-navy-gold.jpg" alt="Five Logo Design tee in navy and gold, front and back" loading="lazy" /></div></div><button type="button" class="arrow prev" aria-label="Previous picture">‹</button><button type="button" class="arrow next" aria-label="Next picture">›</button><div class="picks"><button type="button" aria-pressed="true">Black/Red</button><button type="button" aria-pressed="false">Navy/Gold</button></div></div>
         <div class="product-body">
-          <h3>NW Kali Training Tee</h3>
-          <p class="product-desc">Short sleeve tee in heather grey. 100% cotton. NW Kali mark on the chest, American flag on the right sleeve, and a full NW Kali graphic on the back. Available in sizes M–2XL.</p>
+          <h3>Five Logo Design</h3>
+          <p class="product-desc">Short sleeve tee with the Jeet Kune Do characters on the left chest and the NW Kali sun and four emblems on the back. In Black/Red or Navy/Gold. Sizes&nbsp;S&nbsp;to&nbsp;2XL.</p>
           <div class="product-footer">
             <div class="product-price">$30</div>
-            <div class="shopify-buy-btn-wrapper">
-              <div id='product-component-1777428884093'></div>
-            </div>
+            <a class="btn btn--primary buy" data-item="five-logo-design" href="https://square.link/u/eoo9hVr0">Buy now</a>
           </div>
         </div>
       </div>
-
-      <!-- Long Sleeve Tee -->
-      <div class="product-card">
-        <div class="product-image product-image--dark">[ Product Photo ]</div>
+    </div>
+    <div class="product-grid">
+      <div class="product-card " id="pangarmas-pangamut-tee">
+        <div class="shots"><img src="/images/gear/pangarmas-pangamut-tee.jpg" alt="Pangarmas Pangamut Tee in black" loading="lazy" /></div>
         <div class="product-body">
-          <h3>NW Kali Long Sleeve Tee</h3>
-          <p class="product-desc">Long sleeve tee. Black. NW Kali mark on the chest. Available in sizes M–2XL.</p>
+          <h3>Pangarmas Pangamut Tee</h3>
+          <p class="product-desc">Black short sleeve tee with the red sun and crescent, NW Kali, and Pangarmas Pangamut across the chest. Sizes&nbsp;S&nbsp;to&nbsp;2XL.</p>
           <div class="product-footer">
-            <div class="product-price">$40</div>
-            <div class="shopify-buy-btn-wrapper">
-              <div id='product-component-1777429332759'></div>
-            </div>
+            <div class="product-price">$30</div>
+            <a class="btn btn--primary buy" data-item="pangarmas-pangamut-tee" href="https://square.link/u/J5341ZwU">Buy now</a>
           </div>
         </div>
       </div>
-
-      <!-- Hoodie -->
-      <div class="product-card">
-        <div class="product-image product-image--dark">[ Product Photo ]</div>
+      <div class="product-card " id="old-school-kali-tee">
+        <div class="shots" data-slider><div class="track" tabindex="0" aria-label="Old School Kali Tee pictures"><div class="shot" role="group" aria-label="Front"><img src="/images/gear/old-school-kali-tee-front.jpg" alt="Old School Kali Tee, front" loading="lazy" /></div><div class="shot" role="group" aria-label="Back"><img src="/images/gear/old-school-kali-tee-back.jpg" alt="Old School Kali Tee, back" loading="lazy" /></div></div><button type="button" class="arrow prev" aria-label="Previous picture">‹</button><button type="button" class="arrow next" aria-label="Next picture">›</button><div class="picks"><button type="button" aria-pressed="true">Front</button><button type="button" aria-pressed="false">Back</button></div></div>
         <div class="product-body">
-          <h3>NW Kali Hoodie</h3>
-          <p class="product-desc">Midweight pullover hoodie. Black. NW Kali mark on the chest. Available in sizes M–2XL.</p>
+          <h3>Old School Kali Tee</h3>
+          <p class="product-desc">70’s era Kali tee featuring Eskrima, Arnis, Sikaran, Panantukan, Silat and Pangamut. Charcoal, short sleeve, with the NW Kali sun on the left chest. Sizes&nbsp;S&nbsp;to&nbsp;2XL.</p>
           <div class="product-footer">
-            <div class="product-price">$45</div>
-            <div class="shopify-buy-btn-wrapper">
-              <div id='product-component-1777429306879'></div>
-            </div>
+            <div class="product-price">$30</div>
+            <a class="btn btn--primary buy" data-item="old-school-kali-tee" href="https://square.link/u/2PMBgG4U">Buy now</a>
           </div>
         </div>
       </div>
-
+      <div class="product-card " id="baybayin-tee">
+        <div class="shots" data-slider><div class="track" tabindex="0" aria-label="Baybayin Tee pictures"><div class="shot" role="group" aria-label="Front"><img src="/images/gear/baybayin-tee-front.jpg" alt="Baybayin Tee, front" loading="lazy" /></div><div class="shot" role="group" aria-label="Back"><img src="/images/gear/baybayin-tee-back.jpg" alt="Baybayin Tee, back" loading="lazy" /></div></div><button type="button" class="arrow prev" aria-label="Previous picture">‹</button><button type="button" class="arrow next" aria-label="Next picture">›</button><div class="picks"><button type="button" aria-pressed="true">Front</button><button type="button" aria-pressed="false">Back</button></div></div>
+        <div class="product-body">
+          <h3>Baybayin Tee</h3>
+          <p class="product-desc">Black short sleeve tee with the NW Kali sun and four red emblems on the left side, and the Baybayin Ka with the Jeet Kune Do characters on the back. Sizes&nbsp;S&nbsp;to&nbsp;2XL.</p>
+          <div class="product-footer">
+            <div class="product-price">$30</div>
+            <a class="btn btn--primary buy" data-item="baybayin-tee" href="https://square.link/u/e9UvYrNy">Buy now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="product-section-header product-section-header--next">
+      <h2 class="allcaps">Hoodies</h2>
+    </div>
+    <div class="product-grid product-grid--pair">
+      <div class="product-card " id="baybayin-hoodie">
+        <div class="shots" data-slider><div class="track" tabindex="0" aria-label="Baybayin Hoodie pictures"><div class="shot" role="group" aria-label="Front"><img src="/images/gear/baybayin-hoodie-front.jpg" alt="Baybayin Hoodie, front" loading="lazy" /></div><div class="shot" role="group" aria-label="Back"><img src="/images/gear/baybayin-hoodie-back.jpg" alt="Baybayin Hoodie, back" loading="lazy" /></div></div><button type="button" class="arrow prev" aria-label="Previous picture">‹</button><button type="button" class="arrow next" aria-label="Next picture">›</button><div class="picks"><button type="button" aria-pressed="true">Front</button><button type="button" aria-pressed="false">Back</button></div></div>
+        <div class="product-body">
+          <h3>Baybayin Hoodie</h3>
+          <p class="product-desc">Black zip-up hoodie with the NW Kali sun and four red emblems on the left chest, and the Baybayin Ka with the Jeet Kune Do characters on the back. Sizes&nbsp;S&nbsp;to&nbsp;2XL.</p>
+          <div class="product-footer">
+            <div class="product-price">$50</div>
+            <a class="btn btn--primary buy" data-item="baybayin-hoodie" href="https://square.link/u/cngq1xX8">Buy now</a>
+          </div>
+        </div>
+      </div>
+      <div class="product-card " id="boxing-arts-hoodie">
+        <div class="shots"><img src="/images/gear/boxing-arts-hoodie.jpg" alt="Boxing Arts Hoodie in gray" loading="lazy" /></div>
+        <div class="product-body">
+          <h3>Boxing Arts Hoodie</h3>
+          <p class="product-desc">Gray pullover hoodie with the NW Kali Boxing Arts emblem on the front and Panantukan, Pukulan, Muay Thai and Gung Fu down the right sleeve. Sizes&nbsp;S&nbsp;to&nbsp;2XL.</p>
+          <div class="product-footer">
+            <div class="product-price">$50</div>
+            <a class="btn btn--primary buy" data-item="boxing-arts-hoodie" href="https://square.link/u/sa5lrF2D">Buy now</a>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -504,9 +557,7 @@
           <p class="product-desc">28" rattan eskrima sticks, sold as a pair. The standard tool for all stick work in the NW Kali curriculum — used from your first class through advanced training. Rattan is the traditional material: lightweight, durable, and forgiving on impact.</p>
           <div class="product-footer">
             <div class="product-price">$35</div>
-            <div class="shopify-buy-btn-wrapper">
-              <div id='product-component-1777428959864'></div>
-            </div>
+            <a class="btn btn--primary buy" data-item="rattan-sticks" href="https://square.link/u/kXmZ62S1">Buy now</a>
           </div>
         </div>
       </div>
@@ -518,10 +569,8 @@
           <h3>NW Kali Morale Patch</h3>
           <p class="product-desc">Embroidered NW Kali patch. Black with gray lettering and the NW Kali mark. Hook-and-loop backing fits any bag, pack, or kit. Represent the lineage.</p>
           <div class="product-footer">
-            <div class="product-price">$6</div>
-            <div class="shopify-buy-btn-wrapper">
-              <div id='product-component-1777428817266'></div>
-            </div>
+            <div class="product-price">$7</div>
+            <a class="btn btn--primary buy" data-item="morale-patch" href="https://square.link/u/PlXjjXTw">Buy now</a>
           </div>
         </div>
       </div>
@@ -529,24 +578,15 @@
     </div>
   </section>
 
-  <!-- ─── SEC 5 — SHOPIFY EXPLAINER ─────────────────────── -->
+  <!-- ─── SEC 5 — CHECKOUT ─────────────────────────────── -->
   <section id="sec5">
     <div class="explainer-box">
       <h3>How Checkout Works</h3>
-      <p>Powered by Shopify. No account required.</p>
+      <p>Secure checkout by Square. We ship within the USA only.</p>
       <div class="explainer-steps">
-        <div class="explainer-step">
-          <span class="explainer-step-num">01</span>
-          <span>Click <strong>Add to Cart</strong> on any item. A secure Shopify checkout overlay opens directly on this page — no redirect to a separate storefront.</span>
-        </div>
-        <div class="explainer-step">
-          <span class="explainer-step-num">02</span>
-          <span>Enter your shipping and payment details. Payment is processed securely by Shopify.</span>
-        </div>
-        <div class="explainer-step">
-          <span class="explainer-step-num">03</span>
-          <span>Orders are fulfilled within 5 business days. You will receive a confirmation and tracking information by email.</span>
-        </div>
+        <div class="explainer-step"><span class="explainer-step-num">01</span><span>Click <strong>Buy now</strong> on an item. It opens a secure Square checkout page for that item.</span></div>
+        <div class="explainer-step"><span class="explainer-step-num">02</span><span>Choose your size, and your color if there is a choice, then enter your shipping and payment details. Shipping is $5 per order.</span></div>
+        <div class="explainer-step"><span class="explainer-step-num">03</span><span>Orders are processed within 2 business days. We’ll email you tracking when yours ships.</span></div>
       </div>
     </div>
   </section>
@@ -603,121 +643,6 @@
     </div>
   </footer>
 
-  <!-- ─── SHOPIFY BUY BUTTON SCRIPTS ───────────────────── -->
-  <script type="text/javascript">
-  /*<![CDATA[*/
-  (function () {
-    var scriptURL = 'https://sdks.shopifycdn.com/buy-button/latest/buy-button-storefront.min.js';
-    if (window.ShopifyBuy) {
-      if (window.ShopifyBuy.UI) {
-        ShopifyBuyInit();
-      } else {
-        loadScript();
-      }
-    } else {
-      loadScript();
-    }
-    function loadScript() {
-      var script = document.createElement('script');
-      script.async = true;
-      script.src = scriptURL;
-      (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(script);
-      script.onload = ShopifyBuyInit;
-    }
-    function ShopifyBuyInit() {
-      var client = ShopifyBuy.buildClient({
-        domain: 'y0f4ky-vg.myshopify.com',
-        storefrontAccessToken: 'fe0ea6502b31d3d0b98599d4641c6e85',
-      });
-      var ui = ShopifyBuy.UI.init(client);
-      var commonOptions = {
-        moneyFormat: '%24%7B%7Bamount%7D%7D',
-        options: {
-          "product": {
-            "styles": {
-              "product": {
-                "@media (min-width: 601px)": {
-                  "max-width": "100%",
-                  "margin-left": "0px",
-                  "margin-bottom": "0px"
-                }
-              },
-              "button": {
-                "background-color": "#8B1A1A",
-                "font-family": "Arial, Helvetica, sans-serif",
-                "font-size": "12px",
-                "font-weight": "700",
-                "letter-spacing": "0.04em",
-                ":hover": { "background-color": "#6e1414" },
-                ":focus": { "background-color": "#6e1414" }
-              }
-            },
-            "contents": {
-              "img": false,
-              "title": false,
-              "price": false
-            },
-            "text": { "button": "Add to Cart" }
-          },
-          "modalProduct": {
-            "contents": {
-              "img": false,
-              "imgWithCarousel": true,
-              "button": false,
-              "buttonWithQuantity": true
-            },
-            "styles": {
-              "product": {
-                "@media (min-width: 601px)": {
-                  "max-width": "100%",
-                  "margin-left": "0px",
-                  "margin-bottom": "0px"
-                }
-              }
-            },
-            "text": { "button": "Add to Cart" }
-          },
-          "cart": {
-            "text": { "total": "Subtotal", "button": "Checkout" }
-          },
-          "toggle": {}
-        }
-      };
-
-      // Grey Full-Back Short Sleeve Tee
-      ui.createComponent('product', Object.assign({}, commonOptions, {
-        id: '10160885629012',
-        node: document.getElementById('product-component-1777428884093')
-      }));
-
-      // Long Sleeve Tee
-      ui.createComponent('product', Object.assign({}, commonOptions, {
-        id: '10160890380372',
-        node: document.getElementById('product-component-1777429332759')
-      }));
-
-      // Hoodie
-      ui.createComponent('product', Object.assign({}, commonOptions, {
-        id: '10160891232340',
-        node: document.getElementById('product-component-1777429306879')
-      }));
-
-      // Rattan Training Sticks
-      ui.createComponent('product', Object.assign({}, commonOptions, {
-        id: '10160878878804',
-        node: document.getElementById('product-component-1777428959864')
-      }));
-
-      // Morale Patch
-      ui.createComponent('product', Object.assign({}, commonOptions, {
-        id: '10160873734228',
-        node: document.getElementById('product-component-1777428817266')
-      }));
-    }
-  })();
-  /*]]>*/
-  </script>
-
   <script>
     document.getElementById('gear-form').addEventListener('submit', function (e) {
       e.preventDefault();
@@ -727,6 +652,23 @@
         .then(function (r) { return r.json(); })
         .then(function (d) { if (!d.success) throw 0; form.style.display = 'none'; note.textContent = "You're on the list. We'll be in touch."; })
         .catch(function () { note.textContent = 'That did not send. Please email contact@nwkali.com.'; });
+    });
+  </script>
+
+  <script>
+    // Picture sliders: swipe, arrows, or the labels underneath
+    document.querySelectorAll('[data-slider]').forEach(function (s) {
+      var t = s.querySelector('.track'), b = [].slice.call(s.querySelectorAll('.picks button')), n = b.length;
+      function at() { return Math.round(t.scrollLeft / t.clientWidth); }
+      function go(i) { t.scrollTo({ left: ((i + n) % n) * t.clientWidth }); }
+      b.forEach(function (x, i) { x.addEventListener('click', function () { go(i); }); });
+      s.querySelector('.prev').addEventListener('click', function () { go(at() - 1); });
+      s.querySelector('.next').addEventListener('click', function () { go(at() + 1); });
+      t.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') { e.preventDefault(); go(at() - 1); }
+        if (e.key === 'ArrowRight') { e.preventDefault(); go(at() + 1); }
+      });
+      t.addEventListener('scroll', function () { var k = at(); b.forEach(function (x, i) { x.setAttribute('aria-pressed', i === k); }); });
     });
   </script>
 
