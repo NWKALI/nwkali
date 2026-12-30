@@ -22,7 +22,7 @@ document.querySelectorAll('form.wl').forEach(function (form) {
     e.preventDefault();
     var data = new FormData(form);
     // Puts the area in the email subject so group requests can be sorted by place
-    if (form.id === 'group-form') data.set('subject', 'Group waitlist: ' + data.get('city') + ', ' + data.get('state'));
+    if (form.id === 'group-form') data.set('subject', 'Group training request: ' + data.get('city') + ', ' + data.get('state'));
     button.disabled = true; status.textContent = 'Sending…';
     fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: data })
       .then(function (r) { return r.json(); })

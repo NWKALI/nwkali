@@ -592,6 +592,9 @@
       .how-card:last-child { border-bottom: none; }
       .advantages-grid { grid-template-columns: 1fr; }
     }
+    #client-quote { background: var(--white); padding: var(--pad-v) var(--pad-h); text-align: center; }
+    #client-quote blockquote { max-width: 760px; margin: 0 auto 1.25rem; font-size: 20px; font-style: italic; line-height: 1.7; color: #222; }
+    #client-quote p { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #666; }
   </style>
   <link rel="stylesheet" href="/assets/site.css" />
 </head>
@@ -634,7 +637,7 @@
         </div>
       </div>
       <div class="hero-watermark">
-        <img src="/images/NW Kali Logo.jpeg" alt="NW Kali — Private Filipino Martial Arts Instruction Oregon &amp; Washington" />
+        <img src="/images/NW Kali Logo.jpeg" alt="NW Kali logo" />
       </div>
     </div>
   </section>
@@ -676,7 +679,7 @@
         <div class="how-card">
           <div class="how-num">02</div>
           <h3>Training Structure</h3>
-          <p>Private instruction tailored entirely to your experience level and objectives. No shared classes, no rotating schedules.</p>
+          <p>Private instruction tailored entirely to your experience level and objectives. Your sessions, on your schedule.</p>
         </div>
         <div class="how-card">
           <div class="how-num">03</div>
@@ -698,7 +701,7 @@
       <div class="join-copy">
         <h2>Request private training.</h2>
         <p>Submissions are reviewed before any response is issued. If there is availability and alignment, you will hear back directly.</p>
-        <p>Looking for another way in? <a href="/online/" style="text-decoration:underline;">Train online</a> or <a href="/group-training/" style="text-decoration:underline;">join a group list</a>.</p>
+        <p>Looking for another way in? <a href="/online/" style="text-decoration:underline;">Train online</a> or <a href="/group-training/" style="text-decoration:underline;">train with a group</a>.</p>
       </div>
       <form class="wl" id="private-form" method="POST" action="https://api.web3forms.com/submit" data-done="Your request has been received and will be reviewed. If there is availability and alignment, you will hear back directly.">
         <input type="hidden" name="access_key" value="462dda14-d41c-4bf3-b1ad-5b367cc78719" />
@@ -728,7 +731,7 @@
       <div class="cities-header">
         <span class="eyebrow">Select Your Region</span>
         <h2>Training Regions.</h2>
-        <p>Private instruction is available by appointment across four regions. Select your area to learn about availability, format, and how to begin.</p>
+        <p>Semi-private, group and private instruction across four regions. Select your area to see the formats and how to begin.</p>
       </div>
       <div class="city-grid">
 
@@ -737,7 +740,7 @@
           <div class="city-card-top">
             <div class="city-region">Pacific Northwest · Washington</div>
             <h3>Seattle</h3>
-            <p>Private martial arts and self-defense instruction throughout the greater Seattle region. Filipino Martial Arts, JKD, Silat, and Muay Thai available by appointment.</p>
+            <p>Semi-private, group and private instruction throughout the greater Seattle region. Filipino Martial Arts, JKD, Silat, and Muay Thai.</p>
           </div>
           <a href="/private-training/seattle/" class="btn btn--secondary">Explore Seattle Training</a>
         </div>
@@ -747,7 +750,7 @@
           <div class="city-card-top">
             <div class="city-region">Pacific Northwest · Oregon</div>
             <h3>Portland</h3>
-            <p>Private instruction and seminar availability in the Portland metro area. Kali, JKD, Silat, and Muay Thai by appointment.</p>
+            <p>Semi-private, group and private instruction, and seminars, in the Portland metro area. Kali, JKD, Silat, and Muay Thai.</p>
           </div>
           <a href="/private-training/portland/" class="btn btn--secondary">Explore Portland Training</a>
         </div>
@@ -757,7 +760,7 @@
           <div class="city-card-top">
             <div class="city-region">Intermountain West · Utah</div>
             <h3>Salt Lake City</h3>
-            <p>Private self-defense and martial arts training in Utah. Practical Kali, JKD, and Silat instruction for committed students and professionals.</p>
+            <p>Semi-private, group and private training in Utah. Practical Kali, JKD, and Silat instruction for committed students and professionals.</p>
           </div>
           <a href="/private-training/salt-lake-city/" class="btn btn--secondary">Explore Utah Training</a>
         </div>
@@ -767,7 +770,7 @@
           <div class="city-card-top">
             <div class="city-region">Southwest · Nevada</div>
             <h3>Las Vegas</h3>
-            <p>Appointment-based instruction in Filipino Martial Arts and applied self-defense throughout the Las Vegas area.</p>
+            <p>Semi-private, group and private instruction in Filipino Martial Arts and applied self-defense throughout the Las Vegas area.</p>
           </div>
           <a href="/private-training/las-vegas/" class="btn btn--secondary">Explore Las Vegas Training</a>
         </div>
@@ -784,11 +787,11 @@
       <div class="advantages-grid">
         <div class="advantage-item">
           <h3>Instructor-Directed.</h3>
-          <p>Every session is built around your goals, gaps, and pace. The instruction adapts to you — not a fixed curriculum designed for a group.</p>
+          <p>Every session is built around your goals, gaps, and pace. The instruction adapts to you.</p>
         </div>
         <div class="advantage-item">
           <h3>Accelerated Development.</h3>
-          <p>Focused repetition, immediate correction, and zero wasted time compound rapidly. Private students develop faster. Consistently.</p>
+          <p>Focused repetition and immediate correction compound rapidly when every minute is yours.</p>
         </div>
         <div class="advantage-item">
           <h3>Complete Discretion.</h3>
@@ -808,6 +811,12 @@
         </div>
       </div>
     </div>
+  </section>
+
+  <!-- ─── CLIENT QUOTE ──────────────────────────────────────── -->
+  <section id="client-quote">
+    <blockquote>"Private instruction means the training is built around my schedule and progress, not a class. The progress has been faster than anything I experienced in a group setting."</blockquote>
+    <p>M.M. · Executive</p>
   </section>
 
   <!-- ─── FINAL CTA ─────────────────────────────────────────── -->
